@@ -4,6 +4,8 @@ View on [itch.io](https://iacoposchianchi.itch.io/data-warden) or [Google Play S
 
 Data Warden is an endless runner game with two-touch controls (mobile and PC support), where you follow an endless track while escaping from and dodging a virus. Get your high score on the leaderboard and get better in the practice arena with a timed track.
 
+The game was made in 2023/2024 with Godot 3.
+
 ## Screenshots
 <table>
   <tr>
