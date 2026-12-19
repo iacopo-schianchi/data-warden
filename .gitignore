@@ -1,0 +1,14 @@
+﻿.import/
+.godot/
+config/config.gd
+export_presets.cfg
+Exported/
+*.apk
+*.aab
+*.idsig
+*.pck
+*.wasm
+*.html
+*.js
+*.audio.worklet.js
+android/build/

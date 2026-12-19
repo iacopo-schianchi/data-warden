@@ -1,0 +1,191 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://Assets/Score Font.tres" type="DynamicFont" id=1]
+[ext_resource path="res://Assets/montserrat_extrabold copy.otf" type="DynamicFontData" id=2]
+[ext_resource path="res://UI/DeathScreen.gd" type="Script" id=3]
+
+[sub_resource type="DynamicFont" id=3]
+size = 18
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=5]
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=6]
+content_margin_top = 15.0
+content_margin_bottom = 15.0
+bg_color = Color( 0.211765, 0.396078, 0.713726, 0.815686 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.290196, 0.54902, 1, 1 )
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_top = 15.0
+content_margin_bottom = 15.0
+bg_color = Color( 0.290196, 0.54902, 1, 1 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.290196, 0.54902, 1, 1 )
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+corner_detail = 1
+
+[sub_resource type="DynamicFont" id=7]
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_top = 15.0
+content_margin_bottom = 15.0
+bg_color = Color( 0.211765, 0.396078, 0.713726, 0.815686 )
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color( 0.290196, 0.54902, 1, 1 )
+corner_radius_top_left = 20
+corner_radius_bottom_right = 20
+corner_detail = 1
+
+[node name="DeathScreen" type="Control"]
+pause_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 3 )
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color( 0, 0, 0, 0.231373 )
+
+[node name="TitleLabel" type="Label" parent="."]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -202.5
+margin_top = 55.0
+margin_right = 202.5
+margin_bottom = 88.0
+custom_fonts/font = ExtResource( 1 )
+text = "Oh no, the virus reached you!"
+align = 1
+
+[node name="ScoreLabel" type="Label" parent="."]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -202.5
+margin_top = 111.0
+margin_right = 202.5
+margin_bottom = 144.0
+custom_colors/font_color = Color( 0.717647, 0.717647, 0.717647, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "You saved %s of data"
+align = 1
+
+[node name="HighScoreLabel" type="Label" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.5
+margin_top = -144.0
+margin_right = 202.5
+margin_bottom = -111.0
+custom_colors/font_color = Color( 0.717647, 0.717647, 0.717647, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "%s"
+align = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 3
+visible = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -125.0
+margin_top = -67.0
+margin_right = 125.0
+margin_bottom = 63.0
+custom_constants/separation = 10
+
+[node name="PlayAgainButton" type="Button" parent="CanvasLayer/VBoxContainer"]
+pause_mode = 2
+margin_right = 250.0
+margin_bottom = 51.0
+custom_fonts/font = SubResource( 5 )
+custom_styles/hover = SubResource( 6 )
+custom_styles/pressed = SubResource( 4 )
+custom_styles/focus = SubResource( 6 )
+custom_styles/disabled = SubResource( 6 )
+custom_styles/normal = SubResource( 6 )
+text = "Next User"
+
+[node name="HomeButton" type="Button" parent="CanvasLayer/VBoxContainer"]
+margin_top = 61.0
+margin_right = 250.0
+margin_bottom = 112.0
+custom_fonts/font = SubResource( 5 )
+custom_styles/hover = SubResource( 6 )
+custom_styles/pressed = SubResource( 4 )
+custom_styles/focus = SubResource( 6 )
+custom_styles/disabled = SubResource( 6 )
+custom_styles/normal = SubResource( 6 )
+text = "Home"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -125.0
+margin_top = -67.0
+margin_right = 125.0
+margin_bottom = 63.0
+custom_constants/separation = 10
+
+[node name="ScoreLabel2" type="Label" parent="CanvasLayer/VBoxContainer2"]
+margin_right = 250.0
+margin_bottom = 45.0
+custom_colors/font_color = Color( 0.717647, 0.717647, 0.717647, 1 )
+custom_fonts/font = SubResource( 7 )
+text = "We would appreciate if you gave Data Warden feedback!"
+align = 1
+autowrap = true
+
+[node name="ReviewButton" type="Button" parent="CanvasLayer/VBoxContainer2"]
+margin_top = 55.0
+margin_right = 250.0
+margin_bottom = 106.0
+custom_fonts/font = SubResource( 5 )
+custom_styles/hover = SubResource( 6 )
+custom_styles/pressed = SubResource( 4 )
+custom_styles/focus = SubResource( 6 )
+custom_styles/disabled = SubResource( 6 )
+custom_styles/normal = SubResource( 6 )
+text = "Sure!"
+
+[node name="NoReviewButton" type="Button" parent="CanvasLayer/VBoxContainer2"]
+margin_top = 116.0
+margin_right = 250.0
+margin_bottom = 167.0
+custom_fonts/font = SubResource( 5 )
+custom_styles/hover = SubResource( 6 )
+custom_styles/pressed = SubResource( 4 )
+custom_styles/focus = SubResource( 6 )
+custom_styles/disabled = SubResource( 6 )
+custom_styles/normal = SubResource( 8 )
+text = "Don't ask again"
+
+[connection signal="button_up" from="CanvasLayer/VBoxContainer/PlayAgainButton" to="." method="_on_PlayAgainButton_button_up"]
+[connection signal="button_up" from="CanvasLayer/VBoxContainer/HomeButton" to="." method="_on_HomeButton_button_up"]
+[connection signal="button_up" from="CanvasLayer/VBoxContainer2/ReviewButton" to="." method="_on_ReviewButton_button_up"]
+[connection signal="button_up" from="CanvasLayer/VBoxContainer2/NoReviewButton" to="." method="_on_NoReviewButton_button_up"]

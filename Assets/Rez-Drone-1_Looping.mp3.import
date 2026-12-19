@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/Rez-Drone-1_Looping.mp3-e189a55ee84e2e187a351feba2077c4b.mp3str"
+
+[deps]
+
+source_file="res://Assets/Rez-Drone-1_Looping.mp3"
+dest_files=[ "res://.import/Rez-Drone-1_Looping.mp3-e189a55ee84e2e187a351feba2077c4b.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

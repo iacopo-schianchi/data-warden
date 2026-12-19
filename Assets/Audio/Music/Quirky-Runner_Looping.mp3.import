@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/Quirky-Runner_Looping.mp3-290ddd2f22af269529195e0611ae49a3.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Quirky-Runner_Looping.mp3"
+dest_files=[ "res://.import/Quirky-Runner_Looping.mp3-290ddd2f22af269529195e0611ae49a3.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

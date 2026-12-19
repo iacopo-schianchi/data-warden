@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Effects/PlayerTrail.gd" type="Script" id=1]
+
+[sub_resource type="Curve" id=1]
+_data = [ Vector2( 0, 0.0545454 ), 0.0, 0.965517, 0, 1, Vector2( 0.828571, 0.854545 ), 0.965517, 0.0, 1, 0 ]
+
+[sub_resource type="Gradient" id=2]
+colors = PoolColorArray( 0, 0, 0, 0, 1, 1, 1, 1 )
+
+[node name="PlayerTrail" type="Line2D"]
+width_curve = SubResource( 1 )
+default_color = Color( 0, 0, 0, 1 )
+gradient = SubResource( 2 )
+end_cap_mode = 2
+round_precision = 12
+script = ExtResource( 1 )

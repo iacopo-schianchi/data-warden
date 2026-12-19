@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/Star-Light_Looping.mp3-30c508c79bf47b78e0fb6a9cc476b4d9.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Star-Light_Looping.mp3"
+dest_files=[ "res://.import/Star-Light_Looping.mp3-30c508c79bf47b78e0fb6a9cc476b4d9.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=2.0

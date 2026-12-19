@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/ui-click.mp3-ac9113d7edb4a4f8595ce1407e3accfd.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audio/Effects/ui-click.mp3"
+dest_files=[ "res://.import/ui-click.mp3-ac9113d7edb4a4f8595ce1407e3accfd.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Assets/Audio/Effects/ui-click.mp3" type="AudioStream" id=1]
+[ext_resource path="res://UI/AudioPlayer.gd" type="Script" id=2]
+[ext_resource path="res://Assets/Audio/Music/Star-Light_Looping-loop.wav" type="AudioStream" id=3]
+
+[node name="AudioPlayer" type="Node"]
+script = ExtResource( 2 )
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 3 )
+
+[node name="Effect" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 1 )
+volume_db = 10.0

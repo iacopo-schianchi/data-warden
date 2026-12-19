@@ -1,0 +1,326 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Assets/Track Pieces (1).svg" type="Texture" id=1]
+[ext_resource path="res://World/Track.gd" type="Script" id=2]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 480, 150 )
+
+[node name="Track" type="Node2D"]
+script = ExtResource( 2 )
+
+[node name="VisibleTrackPieces" type="Node2D" parent="."]
+modulate = Color( 0, 0, 0, 1 )
+
+[node name="StoredTrackPieces" type="Node" parent="."]
+
+[node name="TrackPiece1" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece1"]
+position = Vector2( 1625, 485 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 70, 3250, 1190 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece1"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece1"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece1" groups=["track_area"]]
+position = Vector2( 6, 19 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece1/TrackArea"]
+polygon = PoolVector2Array( -6, -19, -6, 282, 12, 282, 40, 287, 71, 294, 95, 301, 129, 311, 160, 319, 203, 327, 259, 333, 317, 335, 393, 332, 474, 321, 553, 306, 710, 269, 847, 227, 975, 196, 1077, 181, 1134, 180, 1183, 184, 1228, 193, 1263, 209, 1286, 227, 1372, 325, 1532, 555, 1699, 798, 1775, 883, 1845, 942, 1932, 999, 2035, 1035, 2119, 1048, 2251, 1037, 2348, 1007, 2436, 955, 2485, 905, 2516, 860, 2549, 780, 2572, 655, 2575, 606, 2587, 528, 2606, 492, 2641, 464, 2706, 430, 2750, 418, 2787, 415, 2845, 419, 2941, 438, 3026, 462, 3088, 477, 3136, 487, 3195, 495, 3244, 499, 3243, 199, 3191, 193, 3096, 169, 2946, 131, 2826, 115, 2757, 116, 2698, 123, 2639, 137, 2556, 167, 2480, 209, 2429, 246, 2381, 291, 2336, 357, 2302, 435, 2285, 514, 2270, 621, 2261, 695, 2253, 714, 2231, 730, 2192, 742, 2150, 747, 2105, 745, 2059, 725, 2009, 688, 1913, 577, 1813, 437, 1669, 221, 1519, 34, 1457, -22, 1384, -67, 1319, -93, 1244, -112, 1110, -122, 997, -113, 865, -88, 730, -52, 648, -27, 495, 12, 420, 26, 315, 35, 213, 23, 105, -7, 15, -19 )
+
+[node name="TrackPiece2" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece2"]
+position = Vector2( 1625, 631 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 1750, 3250, 1350 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece2"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece2"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece2" groups=["track_area"]]
+position = Vector2( 6, 19 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece2/TrackArea"]
+polygon = PoolVector2Array( -6, -19, -6, 295, 49, 363, 137, 463, 231, 535, 335, 579, 441, 602, 610, 592, 715, 563, 817, 510, 987, 391, 1181, 276, 1251, 251, 1283, 251, 1314, 253, 1354, 281, 1416, 338, 1463, 411, 1508, 676, 1590, 914, 1695, 1060, 1784, 1127, 1953, 1212, 2158, 1268, 2404, 1278, 2615, 1215, 2770, 1089, 2828, 931, 2900, 732, 2973, 631, 3046, 567, 3096, 537, 3166, 511, 3244, 499, 3244, 199, 3155, 206, 3063, 228, 2953, 273, 2880, 315, 2827, 356, 2775, 403, 2675, 521, 2597, 661, 2560, 759, 2534, 855, 2524, 901, 2518, 911, 2492, 934, 2412, 959, 2293, 970, 2186, 962, 2093, 941, 2024, 915, 1951, 875, 1883, 813, 1836, 726, 1794, 563, 1761, 356, 1717, 249, 1659, 156, 1540, 42, 1428, -25, 1350, -48, 1299, -53, 1247, -52, 1198, -45, 1132, -29, 1050, 4, 961, 51, 849, 122, 715, 216, 634, 270, 602, 286, 538, 300, 473, 302, 410, 289, 365, 262, 329, 229, 273, 162, 225, 101, 182, 59, 141, 28, 99, 6, 40, -14 )
+
+[node name="TrackPiece3" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece3"]
+position = Vector2( 1625, 601 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 3280, 3250, 1210 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece3"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece3"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece3" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece3/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 303, 128, 424, 205, 484, 305, 537, 412, 572, 499, 589, 577, 596, 652, 600, 715, 605, 743, 614, 755, 632, 798, 840, 835, 947, 872, 1013, 959, 1098, 1086, 1167, 1182, 1197, 1271, 1193, 1370, 1162, 1449, 1114, 1526, 1046, 1593, 975, 1666, 921, 1756, 903, 1848, 919, 2175, 1042, 2430, 1143, 2548, 1165, 2646, 1162, 2714, 1134, 2769, 1094, 2816, 1017, 2846, 896, 2894, 782, 2976, 658, 3087, 562, 3213, 517, 3250, 517, 3250, 218, 3178, 222, 3108, 237, 3019, 266, 2928, 312, 2862, 355, 2796, 412, 2723, 493, 2633, 631, 2593, 716, 2558, 819, 2544, 861, 2323, 780, 2167, 715, 1991, 649, 1854, 613, 1773, 604, 1619, 620, 1493, 673, 1408, 734, 1296, 843, 1244, 888, 1226, 895, 1216, 893, 1190, 886, 1154, 868, 1117, 839, 1100, 806, 1083, 739, 1064, 618, 1052, 570, 1023, 492, 975, 422, 929, 379, 872, 344, 814, 321, 723, 302, 617, 298, 561, 294, 492, 283, 429, 264, 375, 236, 327, 199, 274, 147, 215, 89, 167, 54, 102, 20, 52, 6 )
+
+[node name="TrackPiece4" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece4"]
+position = Vector2( 1625, 649 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 4870, 3250, 1310 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece4"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece4"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece4" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece4/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 301, 45, 302, 109, 307, 215, 330, 313, 366, 386, 407, 461, 465, 520, 528, 624, 673, 740, 846, 854, 991, 964, 1100, 1100, 1197, 1235, 1254, 1397, 1290, 1645, 1297, 1957, 1272, 2335, 1165, 2540, 1057, 2767, 868, 3001, 653, 3184, 530, 3250, 518, 3251, 218, 3189, 222, 3121, 237, 3034, 268, 2963, 307, 2885, 358, 2788, 436, 2588, 614, 2421, 773, 2328, 834, 2151, 912, 1994, 960, 1847, 985, 1781, 989, 1483, 993, 1379, 980, 1277, 951, 1212, 915, 1137, 854, 1005, 702, 888, 526, 766, 355, 653, 232, 462, 105, 285, 37, 210, 20, 138, 8, 83, 4 )
+
+[node name="TrackPiece5" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece5"]
+position = Vector2( 1140, 581 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 3720, 70, 2280, 1180 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece5"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece5"]
+position = Vector2( 2280, 1018 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece5" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece5/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 300, 23, 303, 57, 314, 127, 355, 183, 404, 255, 481, 354, 597, 443, 699, 554, 803, 680, 864, 793, 886, 961, 866, 1115, 801, 1236, 727, 1388, 637, 1450, 611, 1515, 603, 1610, 632, 1678, 709, 1788, 908, 1893, 1038, 2066, 1136, 2203, 1165, 2278, 1168, 2280, 868, 2220, 864, 2154, 847, 2116, 827, 2093, 807, 2043, 745, 1932, 545, 1856, 444, 1771, 375, 1691, 335, 1609, 313, 1533, 303, 1421, 308, 1334, 332, 1240, 373, 1156, 421, 1035, 499, 932, 557, 850, 585, 797, 581, 738, 563, 649, 481, 561, 376, 470, 270, 385, 179, 316, 121, 199, 49, 99, 13 )
+
+[node name="TrackPiece6" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece6"]
+position = Vector2( 1015, 568 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 3970, 1570, 2030, 1140 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece6"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece6"]
+position = Vector2( 2030, 278 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece6" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece6/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 301, 26, 303, 60, 313, 92, 338, 135, 402, 172, 490, 243, 682, 314, 806, 407, 902, 512, 977, 662, 1053, 832, 1107, 1041, 1135, 1172, 1129, 1328, 1081, 1455, 1004, 1551, 926, 1689, 786, 1946, 497, 2030, 430, 2030, 128, 1968, 136, 1898, 160, 1837, 196, 1763, 255, 1689, 329, 1585, 449, 1391, 663, 1349, 704, 1307, 739, 1249, 780, 1176, 817, 1117, 833, 1027, 832, 924, 817, 849, 801, 763, 768, 674, 724, 602, 672, 544, 607, 507, 532, 463, 410, 422, 308, 377, 217, 319, 141, 262, 87, 197, 47, 141, 23, 72, 7 )
+
+[node name="TrackPiece7" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece7"]
+position = Vector2( 479.339, 150 )
+scale = Vector2( 1.00277, 1 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 5040, 3450, 960, 300 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece7"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece7"]
+position = Vector2( 960, 150 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece7" groups=["track_area"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StoredTrackPieces/TrackPiece7/TrackArea"]
+position = Vector2( 480, 150 )
+shape = SubResource( 1 )
+
+[node name="TrackPiece8" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece8"]
+position = Vector2( 1625, 485 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 70, 3250, 1190 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece8"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece8"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece8" groups=["track_area"]]
+position = Vector2( 6, 19 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece8/TrackArea"]
+polygon = PoolVector2Array( -6, -19, -6, 282, 12, 282, 40, 287, 71, 294, 95, 301, 129, 311, 160, 319, 203, 327, 259, 333, 317, 335, 393, 332, 474, 321, 553, 306, 710, 269, 847, 227, 975, 196, 1077, 181, 1134, 180, 1183, 184, 1228, 193, 1263, 209, 1286, 227, 1372, 325, 1532, 555, 1699, 798, 1775, 883, 1845, 942, 1932, 999, 2035, 1035, 2119, 1048, 2251, 1037, 2348, 1007, 2436, 955, 2485, 905, 2516, 860, 2549, 780, 2572, 655, 2575, 606, 2587, 528, 2606, 492, 2641, 464, 2706, 430, 2750, 418, 2787, 415, 2845, 419, 2941, 438, 3026, 462, 3088, 477, 3136, 487, 3195, 495, 3244, 499, 3243, 199, 3191, 193, 3096, 169, 2946, 131, 2826, 115, 2757, 116, 2698, 123, 2639, 137, 2556, 167, 2480, 209, 2429, 246, 2381, 291, 2336, 357, 2302, 435, 2285, 514, 2270, 621, 2261, 695, 2253, 714, 2231, 730, 2192, 742, 2150, 747, 2105, 745, 2059, 725, 2009, 688, 1913, 577, 1813, 437, 1669, 221, 1519, 34, 1457, -22, 1384, -67, 1319, -93, 1244, -112, 1110, -122, 997, -113, 865, -88, 730, -52, 648, -27, 495, 12, 420, 26, 315, 35, 213, 23, 105, -7, 15, -19 )
+
+[node name="TrackPiece9" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece9"]
+position = Vector2( 1625, 631 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 1750, 3250, 1350 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece9"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece9"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece9" groups=["track_area"]]
+position = Vector2( 6, 19 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece9/TrackArea"]
+polygon = PoolVector2Array( -6, -19, -6, 295, 49, 363, 137, 463, 231, 535, 335, 579, 441, 602, 610, 592, 715, 563, 817, 510, 987, 391, 1181, 276, 1251, 251, 1283, 251, 1314, 253, 1354, 281, 1416, 338, 1463, 411, 1508, 676, 1590, 914, 1695, 1060, 1784, 1127, 1953, 1212, 2158, 1268, 2404, 1278, 2615, 1215, 2770, 1089, 2828, 931, 2900, 732, 2973, 631, 3046, 567, 3096, 537, 3166, 511, 3244, 499, 3244, 199, 3155, 206, 3063, 228, 2953, 273, 2880, 315, 2827, 356, 2775, 403, 2675, 521, 2597, 661, 2560, 759, 2534, 855, 2524, 901, 2518, 911, 2492, 934, 2412, 959, 2293, 970, 2186, 962, 2093, 941, 2024, 915, 1951, 875, 1883, 813, 1836, 726, 1794, 563, 1761, 356, 1717, 249, 1659, 156, 1540, 42, 1428, -25, 1350, -48, 1299, -53, 1247, -52, 1198, -45, 1132, -29, 1050, 4, 961, 51, 849, 122, 715, 216, 634, 270, 602, 286, 538, 300, 473, 302, 410, 289, 365, 262, 329, 229, 273, 162, 225, 101, 182, 59, 141, 28, 99, 6, 40, -14 )
+
+[node name="TrackPiece10" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece10"]
+position = Vector2( 1625, 601 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 3280, 3250, 1210 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece10"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece10"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece10" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece10/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 303, 128, 424, 205, 484, 305, 537, 412, 572, 499, 589, 577, 596, 652, 600, 715, 605, 743, 614, 755, 632, 798, 840, 835, 947, 872, 1013, 959, 1098, 1086, 1167, 1182, 1197, 1271, 1193, 1370, 1162, 1449, 1114, 1526, 1046, 1593, 975, 1666, 921, 1756, 903, 1848, 919, 2175, 1042, 2430, 1143, 2548, 1165, 2646, 1162, 2714, 1134, 2769, 1094, 2816, 1017, 2846, 896, 2894, 782, 2976, 658, 3087, 562, 3213, 517, 3250, 517, 3250, 218, 3178, 222, 3108, 237, 3019, 266, 2928, 312, 2862, 355, 2796, 412, 2723, 493, 2633, 631, 2593, 716, 2558, 819, 2544, 861, 2323, 780, 2167, 715, 1991, 649, 1854, 613, 1773, 604, 1619, 620, 1493, 673, 1408, 734, 1296, 843, 1244, 888, 1226, 895, 1216, 893, 1190, 886, 1154, 868, 1117, 839, 1100, 806, 1083, 739, 1064, 618, 1052, 570, 1023, 492, 975, 422, 929, 379, 872, 344, 814, 321, 723, 302, 617, 298, 561, 294, 492, 283, 429, 264, 375, 236, 327, 199, 274, 147, 215, 89, 167, 54, 102, 20, 52, 6 )
+
+[node name="TrackPiece11" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece11"]
+position = Vector2( 1625, 649 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 10, 4870, 3250, 1310 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece11"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece11"]
+position = Vector2( 3250, 368 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece11" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece11/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 301, 45, 302, 109, 307, 215, 330, 313, 366, 386, 407, 461, 465, 520, 528, 624, 673, 740, 846, 854, 991, 964, 1100, 1100, 1197, 1235, 1254, 1397, 1290, 1645, 1297, 1957, 1272, 2335, 1165, 2540, 1057, 2767, 868, 3001, 653, 3184, 530, 3250, 518, 3251, 218, 3189, 222, 3121, 237, 3034, 268, 2963, 307, 2885, 358, 2788, 436, 2588, 614, 2421, 773, 2328, 834, 2151, 912, 1994, 960, 1847, 985, 1781, 989, 1483, 993, 1379, 980, 1277, 951, 1212, 915, 1137, 854, 1005, 702, 888, 526, 766, 355, 653, 232, 462, 105, 285, 37, 210, 20, 138, 8, 83, 4 )
+
+[node name="TrackPiece12" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece12"]
+position = Vector2( 1140, 581 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 3720, 70, 2280, 1180 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece12"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece12"]
+position = Vector2( 2280, 1018 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece12" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece12/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 300, 23, 303, 57, 314, 127, 355, 183, 404, 255, 481, 354, 597, 443, 699, 554, 803, 680, 864, 793, 886, 961, 866, 1115, 801, 1236, 727, 1388, 637, 1450, 611, 1515, 603, 1610, 632, 1678, 709, 1788, 908, 1893, 1038, 2066, 1136, 2203, 1165, 2278, 1168, 2280, 868, 2220, 864, 2154, 847, 2116, 827, 2093, 807, 2043, 745, 1932, 545, 1856, 444, 1771, 375, 1691, 335, 1609, 313, 1533, 303, 1421, 308, 1334, 332, 1240, 373, 1156, 421, 1035, 499, 932, 557, 850, 585, 797, 581, 738, 563, 649, 481, 561, 376, 470, 270, 385, 179, 316, 121, 199, 49, 99, 13 )
+
+[node name="TrackPiece13" type="Node2D" parent="StoredTrackPieces"]
+visible = false
+modulate = Color( 0.129412, 0.129412, 0.129412, 1 )
+scale = Vector2( 1, -1 )
+z_index = -2
+
+[node name="Sprite" type="Sprite" parent="StoredTrackPieces/TrackPiece13"]
+position = Vector2( 1015, 568 )
+z_index = -2
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 3970, 1570, 2030, 1140 )
+
+[node name="Start" type="Position2D" parent="StoredTrackPieces/TrackPiece13"]
+position = Vector2( 0, 150 )
+
+[node name="End" type="Position2D" parent="StoredTrackPieces/TrackPiece13"]
+position = Vector2( 2030, 278 )
+
+[node name="TrackArea" type="Area2D" parent="StoredTrackPieces/TrackPiece13" groups=["track_area"]]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StoredTrackPieces/TrackPiece13/TrackArea"]
+polygon = PoolVector2Array( 0, 0, 0, 301, 26, 303, 60, 313, 92, 338, 135, 402, 172, 490, 243, 682, 314, 806, 407, 902, 512, 977, 662, 1053, 832, 1107, 1041, 1135, 1172, 1129, 1328, 1081, 1455, 1004, 1551, 926, 1689, 786, 1946, 497, 2030, 430, 2030, 128, 1968, 136, 1898, 160, 1837, 196, 1763, 255, 1689, 329, 1585, 449, 1391, 663, 1349, 704, 1307, 739, 1249, 780, 1176, 817, 1117, 833, 1027, 832, 924, 817, 849, 801, 763, 768, 674, 724, 602, 672, 544, 607, 507, 532, 463, 410, 422, 308, 377, 217, 319, 141, 262, 87, 197, 47, 141, 23, 72, 7 )

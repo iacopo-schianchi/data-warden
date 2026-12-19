@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/Cyber-REM_Looping.mp3-2af7d16557292264fa6623571dcf6c5f.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audio/Music/Cyber-REM_Looping.mp3"
+dest_files=[ "res://.import/Cyber-REM_Looping.mp3-2af7d16557292264fa6623571dcf6c5f.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0
