@@ -1,4 +1,4 @@
-# Adapted Glitch Effect Shader by Yui Kinomoto @arlez80 (MIT License), modifying abberation dynamically based on distance from virus to player
+# Adapted Glitch Effect Shader by Yui Kinomoto @arlez80 (MIT License), modifying aberration dynamically based on distance from virus to player
 
 [gd_resource type="Shader" format=2]
 
